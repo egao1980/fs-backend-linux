@@ -1,7 +1,7 @@
 (defsystem "fs-backend-linux"
   :version "0.2.0"
   :description "Linux mechanisms for cl-stack-pathlib: the inotify change journal, FICLONE reflink clones"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   ;; libc only (inotify_init1, inotify_add_watch, inotify_rm_watch, read,
   ;; open, ioctl, unlink, close, __errno_location): no foreign library to
