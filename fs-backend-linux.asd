@@ -18,7 +18,7 @@
 
 (defsystem "fs-backend-linux/tests"
   :depends-on ("fs-backend-linux" "cl-stack-pathlib/journal-suite"
-               "cl-stack-pathlib/clone-suite" "rove" "uiop")
+               "cl-stack-pathlib/clone-suite" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2") "uiop")
   :pathname "tests"
   :serial t
   :components ((:file "package")
